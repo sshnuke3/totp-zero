@@ -1,0 +1,41 @@
+{
+  "app_name": "TOTP Zero",
+  "package_name": "totp-zero",
+  "version": "0.1.0",
+  "description": "Offline TOTP two-factor codes for CardputerZero",
+  "store": {
+    "author": {
+      "display_name": "sshnuke3",
+      "github": "sshnuke3"
+    },
+    "categories": [
+      "Security",
+      "System Tools"
+    ],
+    "description": "TOTP Zero turns your CardputerZero into an offline two-factor token. Accounts are listed with live 6/8-digit codes and a countdown bar; Enter shows one code full-screen. Add accounts by typing a base32 secret or an otpauth:// URI on the 46-key keyboard. Secrets stay on the device in a PIN-encrypted vault, codes are generated locally (RFC 4226/6238, SHA1/256/512), and no network is needed after the clock is set. Controls: W/S or arrows move, Enter big code, A add, D delete, Esc quit.",
+    "icon": "assets/images/totp-zero.png",
+    "license": "MIT",
+    "locales": {
+      "zh-CN": {
+        "summary": "离线两步验证码令牌：大数字、倒计时、PIN 锁",
+        "title": "TOTP Zero 两步验证码"
+      }
+    },
+    "permissions": {
+      "additional_hardware": false,
+      "background_service": false,
+      "camera": false,
+      "external_display": false,
+      "imu": false,
+      "microphone": false,
+      "network": false
+    },
+    "screenshots": [
+      "screenshot/main.png",
+      "screenshot/big-code.png"
+    ],
+    "share_code": "TZ01",
+    "source_repo": "https://github.com/sshnuke3/totp-zero",
+    "summary": "Offline TOTP codes on the keyboard: big digits, countdown, PIN lock"
+  }
+}
